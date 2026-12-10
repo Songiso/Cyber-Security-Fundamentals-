@@ -3,3 +3,4 @@ tcp/ip model
 DNS
 sunetting
 in details
+error chcecking
